@@ -1,0 +1,31 @@
+:root {
+  --bg: #f7f6f2;
+  --panel: #ffffff;
+  --ink: #232520;
+  --ink-soft: #6b6d64;
+  --line: #dedad0;
+  --contact: #b3413a;
+  --nurture: #c8912f;
+  --disqualify: #9a9c93;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.mono {
+  font-family: var(--font-mono), monospace;
+}
+
+a {
+  color: inherit;
+}
